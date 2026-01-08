@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<body>
+ <div class="dashboard">
+
+  <!-- LEFT PANEL -->
+  <div class="panel left">
+    <h3>Add Transaction</h3>
+    <input type="text" id="title" placeholder="Title">
+    <input type="number" id="amount" placeholder="Amount">
+    <select id="type">
+      <option value="income">Income</option>
+      <option value="expense">Expense</option>
+    </select>
+    <button onclick="addTransaction()">Add</button>
+    <img src="img/1.png" class="panel-image">
+  </div>
+
+  <!-- CENTER PANEL -->
+  <div class="panel center">
+    <h1>Expense Tracker</h1>
+
+    <div class="balance-box">
+      <h3>Balance</h3>
+      <div class="balance">₹<span id="balance">0</span></div>
+
+      <div class="inc-exp">
+        <div>
+          <h4>Income</h4>
+          <p class="income">₹<span id="income">0</span></p>
+        </div>
+        <div>
+          <h4>Expense</h4>
+          <p class="expense">₹<span id="expense">0</span></p>
+        </div>
+      </div>
+    </div>
+
+    <canvas id="pieChart"></canvas>
+    <canvas id="compareChart"></canvas>
+  </div>
+
+  <!-- RIGHT PANEL -->
+  <div class="panel right">
+    <h3>History</h3>
+    <ul id="list"></ul>
+  </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="index.js"></script>
+
+</body>
+</html>
